@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="SV22T1020058.Admin/SV22T1020058.Admin.csproj" Id="da5644fc-a7ff-49f1-8e6a-03b4f70d1fdd">
+    <BuildDependency Project="SV22T1020058.BusinessLayers/SV22T1020058.BusinessLayers.csproj" />
+    <BuildDependency Project="SV22T1020058.DataLayers/SV22T1020058.DataLayers.csproj" />
+    <BuildDependency Project="SV22T1020058.Models/SV22T1020058.Models.csproj" />
+    <BuildDependency Project="SV22T1020058.Shop/SV22T1020058.Shop.csproj" />
+  </Project>
+  <Project Path="SV22T1020058.BusinessLayers/SV22T1020058.BusinessLayers.csproj" Id="b7500586-5709-4f50-bdc8-3b81aa600ca4" />
+  <Project Path="SV22T1020058.DataLayers/SV22T1020058.DataLayers.csproj" Id="c865abad-9509-4f29-9aa8-372ddf72b256" />
+  <Project Path="SV22T1020058.Models/SV22T1020058.Models.csproj" Id="76ce3525-4417-4c88-a367-4f99f8fe0e2a" />
+  <Project Path="SV22T1020058.Shop/SV22T1020058.Shop.csproj" Id="cd870023-13b7-4f2b-ad10-6ec756a6bb5c" />
+</Solution>
